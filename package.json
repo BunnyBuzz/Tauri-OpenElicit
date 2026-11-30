@@ -1,0 +1,52 @@
+{
+  "name": "expozi",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "dev:tauri": "tauri dev",
+    "prepare:dev": "node scripts/prepare-tauri.mjs --dev",
+    "prepare:tauri": "node scripts/prepare-tauri.mjs",
+    "build:tauri": "tauri build"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.1",
+    "@tauri-apps/api": "2.12.5",
+    "@tauri-apps/plugin-dialog": "^2.8.4",
+    "@tauri-apps/plugin-opener": "^2.7.3",
+    "cheerio": "^1.2.0",
+    "docx": "^9.15.0",
+    "duck-duck-scrape": "^2.2.7",
+    "got-scraping": "^4.2.2",
+    "lucide-react": "^0.469.0",
+    "node-llama-cpp": "^3.22.1",
+    "pdfkit": "0.21.0",
+    "playwright-core": "^1.64.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sql.js": "^1.14.2",
+    "wink-bm25-text-search": "^3.1.2",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.64.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.3"
+  },
+  "allowScripts": {
+    "node-llama-cpp@3.22.1": true,
+    "onnxruntime-node@1.30.0": true,
+    "esbuild@0.25.12": true,
+    "protobufjs@7.6.6": true
+  }
+}

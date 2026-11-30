@@ -1,0 +1,382 @@
+{
+  "schemaVersion": "0.1",
+  "generatedAt": "2026-11-30T15:34:29.323Z",
+  "targetDir": "/home/adam/Desktop/Tauri-OpenElicit",
+  "appName": "expozi",
+  "rustScaffoldPresent": true,
+  "portProgress": {
+    "totalCommands": 38,
+    "definedCommands": 1,
+    "registeredCommands": 30,
+    "implementedCommands": 1,
+    "autoPortedCommands": 0,
+    "unsafeBlockCount": 0,
+    "percentImplemented": 2.6,
+    "commands": [
+      {
+        "channel": "expozi:export-report",
+        "rustCommand": "expozi_export_report",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "expozi:open-devtools",
+        "rustCommand": "expozi_open_devtools",
+        "definedInRust": true,
+        "registeredInHandler": true,
+        "implemented": true,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "expozi:reader-status",
+        "rustCommand": "expozi_reader_status",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:cancel-download",
+        "rustCommand": "rag_cancel_download",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:delete-key",
+        "rustCommand": "rag_delete_key",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:done",
+        "rustCommand": "rag_done",
+        "definedInRust": false,
+        "registeredInHandler": false,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:download-model",
+        "rustCommand": "rag_download_model",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:download-progress",
+        "rustCommand": "rag_download_progress",
+        "definedInRust": false,
+        "registeredInHandler": false,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:follow-up",
+        "rustCommand": "rag_follow_up",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:get-backend",
+        "rustCommand": "rag_get_backend",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:get-keys",
+        "rustCommand": "rag_get_keys",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:get-status",
+        "rustCommand": "rag_get_status",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:import-model",
+        "rustCommand": "rag_import_model",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:library-add",
+        "rustCommand": "rag_library_add",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:library-list",
+        "rustCommand": "rag_library_list",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:library-remove",
+        "rustCommand": "rag_library_remove",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:load-model",
+        "rustCommand": "rag_load_model",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:open-models-folder",
+        "rustCommand": "rag_open_models_folder",
+        "definedInRust": false,
+        "registeredInHandler": false,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:progress",
+        "rustCommand": "rag_progress",
+        "definedInRust": false,
+        "registeredInHandler": false,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:prompt",
+        "rustCommand": "rag_prompt",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:report-extractions",
+        "rustCommand": "rag_report_extractions",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:report-qa",
+        "rustCommand": "rag_report_qa",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:report-step-data",
+        "rustCommand": "rag_report_step_data",
+        "definedInRust": false,
+        "registeredInHandler": false,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:report-versions",
+        "rustCommand": "rag_report_versions",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:research",
+        "rustCommand": "rag_research",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:screening-list",
+        "rustCommand": "rag_screening_list",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:screening-set",
+        "rustCommand": "rag_screening_set",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:session-load",
+        "rustCommand": "rag_session_load",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:session-memory-check",
+        "rustCommand": "rag_session_memory_check",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:sessions-list",
+        "rustCommand": "rag_sessions_list",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:set-backend",
+        "rustCommand": "rag_set_backend",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:set-key",
+        "rustCommand": "rag_set_key",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:status",
+        "rustCommand": "rag_status",
+        "definedInRust": false,
+        "registeredInHandler": false,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:stop-prompt",
+        "rustCommand": "rag_stop_prompt",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:stop-research",
+        "rustCommand": "rag_stop_research",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:test-key",
+        "rustCommand": "rag_test_key",
+        "definedInRust": false,
+        "registeredInHandler": true,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:token",
+        "rustCommand": "rag_token",
+        "definedInRust": false,
+        "registeredInHandler": false,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      },
+      {
+        "channel": "rag:tool",
+        "rustCommand": "rag_tool",
+        "definedInRust": false,
+        "registeredInHandler": false,
+        "implemented": false,
+        "autoPorted": false,
+        "unimplementedSubActions": []
+      }
+    ]
+  },
+  "replay": {
+    "hasRecordings": false,
+    "hasCandidateResults": false,
+    "totalCases": 0,
+    "passed": 0,
+    "failed": 0,
+    "missing": 0,
+    "parityPercent": null,
+    "cases": []
+  },
+  "cargoCheck": {
+    "ran": false,
+    "passed": null,
+    "output": null
+  },
+  "configChecks": {
+    "tauriConfValid": true,
+    "capabilitiesValid": true,
+    "shimWiredInHtml": null,
+    "warnings": []
+  },
+  "verdict": "IN_PROGRESS"
+}

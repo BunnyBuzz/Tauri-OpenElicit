@@ -1,0 +1,1579 @@
+{
+  "schemaVersion": "0.1",
+  "generatedAt": "2026-11-30T15:14:50.869Z",
+  "project": {
+    "targetDir": "/home/adam/Desktop/Tauri-OpenElicit",
+    "hasPackageJson": true,
+    "appName": "expozi",
+    "appVersion": "0.1.0",
+    "electronVersion": "^44.7.0",
+    "packageManager": "npm",
+    "frontendFramework": "React",
+    "bundler": "Vite",
+    "mainEntry": "electron/main.cjs",
+    "preloadFiles": [
+      "electron/preload.cjs"
+    ],
+    "scannedFiles": 149
+  },
+  "isElectronProject": true,
+  "readiness": {
+    "score": 97,
+    "grade": "A",
+    "verdict": "Ideal candidate for fast, piece-by-piece Tauri v2 migration.",
+    "deductions": [
+      {
+        "reason": "Large IPC surface (38 channels)",
+        "points": 3
+      }
+    ]
+  },
+  "ipcChannels": [
+    {
+      "channel": "expozi:export-report",
+      "rustCommand": "expozi_export_report",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 49
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 8
+        }
+      ],
+      "bridgeMethods": [
+        "expozi.exportReport"
+      ],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "expozi:open-devtools",
+      "rustCommand": "expozi_open_devtools",
+      "kind": "send",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 44
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 7
+        }
+      ],
+      "bridgeMethods": [
+        "expozi.openDevTools"
+      ],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "expozi:reader-status",
+      "rustCommand": "expozi_reader_status",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 62
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 9
+        }
+      ],
+      "bridgeMethods": [
+        "expozi.readerStatus"
+      ],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:cancel-download",
+      "rustCommand": "rag_cancel_download",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 86
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 13
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:delete-key",
+      "rustCommand": "rag_delete_key",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 314
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 38
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:done",
+      "rustCommand": "rag_done",
+      "kind": "event",
+      "mainHandlers": [],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 49
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": false
+    },
+    {
+      "channel": "rag:download-model",
+      "rustCommand": "rag_download_model",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 74
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 12
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:download-progress",
+      "rustCommand": "rag_download_progress",
+      "kind": "event",
+      "mainHandlers": [],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 64
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": false
+    },
+    {
+      "channel": "rag:follow-up",
+      "rustCommand": "rag_follow_up",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 237
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 23
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:get-backend",
+      "rustCommand": "rag_get_backend",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 320
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 40
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:get-keys",
+      "rustCommand": "rag_get_keys",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 313
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 37
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:get-status",
+      "rustCommand": "rag_get_status",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 73
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 11
+        }
+      ],
+      "bridgeMethods": [
+        "expozi.rag"
+      ],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:import-model",
+      "rustCommand": "rag_import_model",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 94
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 15
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:library-add",
+      "rustCommand": "rag_library_add",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 306
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 34
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:library-list",
+      "rustCommand": "rag_library_list",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 305
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 33
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:library-remove",
+      "rustCommand": "rag_library_remove",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 307
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 35
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:load-model",
+      "rustCommand": "rag_load_model",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 105
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 16
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:open-models-folder",
+      "rustCommand": "rag_open_models_folder",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 90
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 14
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:progress",
+      "rustCommand": "rag_progress",
+      "kind": "event",
+      "mainHandlers": [],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 59
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": false
+    },
+    {
+      "channel": "rag:prompt",
+      "rustCommand": "rag_prompt",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 116
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 17
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:report-extractions",
+      "rustCommand": "rag_report_extractions",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 296
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 27
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:report-qa",
+      "rustCommand": "rag_report_qa",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 273
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 25
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:report-step-data",
+      "rustCommand": "rag_report_step_data",
+      "kind": "event",
+      "mainHandlers": [],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 74
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": false
+    },
+    {
+      "channel": "rag:report-versions",
+      "rustCommand": "rag_report_versions",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 295
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 26
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:research",
+      "rustCommand": "rag_research",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 158
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 20
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:screening-list",
+      "rustCommand": "rag_screening_list",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 300
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 30
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:screening-set",
+      "rustCommand": "rag_screening_set",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 299
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 29
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:session-load",
+      "rustCommand": "rag_session_load",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 301
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 31
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:session-memory-check",
+      "rustCommand": "rag_session_memory_check",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 236
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 22
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:sessions-list",
+      "rustCommand": "rag_sessions_list",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 304
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 32
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:set-backend",
+      "rustCommand": "rag_set_backend",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 321
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 41
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:set-key",
+      "rustCommand": "rag_set_key",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 308
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 36
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:status",
+      "rustCommand": "rag_status",
+      "kind": "event",
+      "mainHandlers": [],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 54
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": false
+    },
+    {
+      "channel": "rag:stop-prompt",
+      "rustCommand": "rag_stop_prompt",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 154
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 18
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:stop-research",
+      "rustCommand": "rag_stop_research",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 232
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 21
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:test-key",
+      "rustCommand": "rag_test_key",
+      "kind": "invoke",
+      "mainHandlers": [
+        {
+          "file": "electron/main.cjs",
+          "line": 319
+        }
+      ],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 39
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": true
+    },
+    {
+      "channel": "rag:token",
+      "rustCommand": "rag_token",
+      "kind": "event",
+      "mainHandlers": [],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 44
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": false
+    },
+    {
+      "channel": "rag:tool",
+      "rustCommand": "rag_tool",
+      "kind": "event",
+      "mainHandlers": [],
+      "rendererCalls": [
+        {
+          "file": "electron/preload.cjs",
+          "line": 69
+        }
+      ],
+      "bridgeMethods": [],
+      "subActions": [],
+      "matched": false
+    }
+  ],
+  "dynamicIpcWarnings": [],
+  "bridgeBindings": [
+    {
+      "namespace": "expozi",
+      "method": "platform",
+      "channel": null,
+      "kind": "value",
+      "dynamicChannel": false,
+      "location": {
+        "file": "electron/preload.cjs",
+        "line": 5
+      }
+    },
+    {
+      "namespace": "expozi",
+      "method": "version",
+      "channel": null,
+      "kind": "value",
+      "dynamicChannel": false,
+      "location": {
+        "file": "electron/preload.cjs",
+        "line": 6
+      }
+    },
+    {
+      "namespace": "expozi",
+      "method": "openDevTools",
+      "channel": "expozi:open-devtools",
+      "kind": "send",
+      "dynamicChannel": false,
+      "location": {
+        "file": "electron/preload.cjs",
+        "line": 7
+      }
+    },
+    {
+      "namespace": "expozi",
+      "method": "exportReport",
+      "channel": "expozi:export-report",
+      "kind": "invoke",
+      "dynamicChannel": false,
+      "location": {
+        "file": "electron/preload.cjs",
+        "line": 8
+      }
+    },
+    {
+      "namespace": "expozi",
+      "method": "readerStatus",
+      "channel": "expozi:reader-status",
+      "kind": "invoke",
+      "dynamicChannel": false,
+      "location": {
+        "file": "electron/preload.cjs",
+        "line": 9
+      }
+    },
+    {
+      "namespace": "expozi",
+      "method": "rag",
+      "channel": "rag:get-status",
+      "kind": "invoke",
+      "dynamicChannel": false,
+      "location": {
+        "file": "electron/preload.cjs",
+        "line": 10
+      }
+    }
+  ],
+  "apiMappings": [
+    {
+      "api": "electron.dialog",
+      "category": "electron",
+      "tauriTarget": "tauri-plugin-dialog",
+      "tauriPlugin": "tauri-plugin-dialog",
+      "capabilities": [
+        "dialog:default"
+      ],
+      "difficulty": "easy",
+      "note": "Direct 1:1 replacement via official Tauri v2 dialog plugin.",
+      "locations": [
+        {
+          "file": "electron/export.cjs",
+          "line": 258
+        },
+        {
+          "file": "electron/main.cjs",
+          "line": 96
+        }
+      ]
+    },
+    {
+      "api": "electron.clipboard",
+      "category": "electron",
+      "tauriTarget": "tauri-plugin-clipboard-manager",
+      "tauriPlugin": "tauri-plugin-clipboard-manager",
+      "capabilities": [
+        "clipboard-manager:allow-read-text",
+        "clipboard-manager:allow-write-text"
+      ],
+      "difficulty": "easy",
+      "note": "Replace with tauri-plugin-clipboard-manager.",
+      "locations": [
+        {
+          "file": "src/App.tsx",
+          "line": 801
+        },
+        {
+          "file": "src/components/DetailPane.tsx",
+          "line": 35
+        },
+        {
+          "file": "src/components/ReportView.tsx",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "api": "electron.shell",
+      "category": "electron",
+      "tauriTarget": "tauri-plugin-opener",
+      "tauriPlugin": "tauri-plugin-opener",
+      "capabilities": [
+        "opener:default"
+      ],
+      "difficulty": "easy",
+      "note": "Use tauri-plugin-opener for external URLs and local files.",
+      "locations": [
+        {
+          "file": "electron/main.cjs",
+          "line": 91
+        }
+      ]
+    },
+    {
+      "api": "electron.app.getPath",
+      "category": "electron",
+      "tauriTarget": "tauri::Manager::path() (PathResolver)",
+      "tauriPlugin": null,
+      "capabilities": [
+        "core:path:default"
+      ],
+      "difficulty": "easy",
+      "note": "Map app.getPath('userData' | 'downloads' | 'documents') to app.path().app_data_dir() etc.",
+      "locations": [
+        {
+          "file": "electron/export.cjs",
+          "line": 260
+        },
+        {
+          "file": "electron/rag/paths.cjs",
+          "line": 12
+        },
+        {
+          "file": "electron/rag/paths.cjs",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "api": "node:fs",
+      "category": "node",
+      "tauriTarget": "std::fs / tauri-plugin-fs",
+      "tauriPlugin": "tauri-plugin-fs",
+      "capabilities": [
+        "fs:default"
+      ],
+      "difficulty": "easy",
+      "note": "Move file operations into Rust #[tauri::command] using std::fs or tauri-plugin-fs.",
+      "locations": [
+        {
+          "file": "electron/export.cjs",
+          "line": 8
+        },
+        {
+          "file": "electron/rag/db.cjs",
+          "line": 1
+        },
+        {
+          "file": "electron/rag/download.cjs",
+          "line": 1
+        },
+        {
+          "file": "electron/rag/embed-onnx.cjs",
+          "line": 8
+        },
+        {
+          "file": "electron/rag/index.cjs",
+          "line": 1
+        },
+        {
+          "file": "electron/rag/llm.cjs",
+          "line": 1
+        },
+        {
+          "file": "electron/rag/paths.cjs",
+          "line": 1
+        },
+        {
+          "file": "electron/rag/readers.cjs",
+          "line": 13
+        },
+        {
+          "file": "scripts/agent-live-check.mjs",
+          "line": 8
+        },
+        {
+          "file": "scripts/audit-runner.cjs",
+          "line": 3
+        },
+        {
+          "file": "scripts/csv-bridge-test.mjs",
+          "line": 5
+        },
+        {
+          "file": "scripts/db-migrate-test.cjs",
+          "line": 5
+        },
+        {
+          "file": "scripts/embed-settings-check.mjs",
+          "line": 6
+        },
+        {
+          "file": "scripts/export-test.cjs",
+          "line": 6
+        },
+        {
+          "file": "scripts/packaged-smoke.mjs",
+          "line": 8
+        },
+        {
+          "file": "scripts/rag-stage0-check.mjs",
+          "line": 4
+        },
+        {
+          "file": "scripts/rag-stage0-full.mjs",
+          "line": 4
+        },
+        {
+          "file": "scripts/rag-stage0-shots.mjs",
+          "line": 2
+        },
+        {
+          "file": "scripts/rag-stage1-check.mjs",
+          "line": 3
+        },
+        {
+          "file": "scripts/rag-stage2-check.mjs",
+          "line": 5
+        },
+        {
+          "file": "scripts/rag-stage2-gate.mjs",
+          "line": 5
+        },
+        {
+          "file": "scripts/rag-stage2-ui.mjs",
+          "line": 2
+        },
+        {
+          "file": "scripts/rag-stage25a-check.mjs",
+          "line": 8
+        },
+        {
+          "file": "scripts/rag-stage25b-check.mjs",
+          "line": 8
+        },
+        {
+          "file": "scripts/rag-stage25c-check.mjs",
+          "line": 9
+        },
+        {
+          "file": "scripts/rag-stage3-check.mjs",
+          "line": 15
+        },
+        {
+          "file": "scripts/rag-stage4-check.mjs",
+          "line": 19
+        },
+        {
+          "file": "scripts/rag-ui-check.mjs",
+          "line": 5
+        },
+        {
+          "file": "scripts/rag-v2-test.mjs",
+          "line": 7
+        },
+        {
+          "file": "scripts/report-flow-test.cjs",
+          "line": 3
+        },
+        {
+          "file": "scripts/settings-ui-check.mjs",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "api": "node:child_process",
+      "category": "node",
+      "tauriTarget": "std::process::Command / tauri-plugin-shell",
+      "tauriPlugin": "tauri-plugin-shell",
+      "capabilities": [
+        "shell:allow-execute"
+      ],
+      "difficulty": "medium",
+      "note": "Port spawned commands to Rust std::process::Command or scoped tauri-plugin-shell sidecars.",
+      "locations": [
+        {
+          "file": "electron/rag/readers.cjs",
+          "line": 15
+        },
+        {
+          "file": "scripts/csv-bridge-test.mjs",
+          "line": 8
+        },
+        {
+          "file": "scripts/packaged-smoke.mjs",
+          "line": 9
+        },
+        {
+          "file": "scripts/rag-stage2-check.mjs",
+          "line": 8
+        },
+        {
+          "file": "scripts/rag-stage2-gate.mjs",
+          "line": 8
+        },
+        {
+          "file": "scripts/rag-stage2-ui.mjs",
+          "line": 5
+        },
+        {
+          "file": "scripts/rag-stage3-check.mjs",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "api": "node:os",
+      "category": "node",
+      "tauriTarget": "tauri-plugin-os / std::env::consts",
+      "tauriPlugin": "tauri-plugin-os",
+      "capabilities": [
+        "os:default"
+      ],
+      "difficulty": "easy",
+      "note": "Replace platform/arch queries with tauri-plugin-os or std::env::consts.",
+      "locations": [
+        {
+          "file": "electron/export.cjs",
+          "line": 9
+        },
+        {
+          "file": "scripts/csv-bridge-test.mjs",
+          "line": 6
+        },
+        {
+          "file": "scripts/db-migrate-test.cjs",
+          "line": 6
+        },
+        {
+          "file": "scripts/rag-ab.mjs",
+          "line": 5
+        },
+        {
+          "file": "scripts/rag-clean.mjs",
+          "line": 3
+        },
+        {
+          "file": "scripts/rag-embed-bench.mjs",
+          "line": 1
+        },
+        {
+          "file": "scripts/rag-embed-test.mjs",
+          "line": 2
+        },
+        {
+          "file": "scripts/rag-harness.mjs",
+          "line": 2
+        },
+        {
+          "file": "scripts/rag-lazy-test.mjs",
+          "line": 4
+        },
+        {
+          "file": "scripts/rag-live-pipe.mjs",
+          "line": 6
+        },
+        {
+          "file": "scripts/rag-pipe.mjs",
+          "line": 2
+        },
+        {
+          "file": "scripts/rag-queries-debug.mjs",
+          "line": 3
+        },
+        {
+          "file": "scripts/rag-stage2-check.mjs",
+          "line": 6
+        },
+        {
+          "file": "scripts/rag-stage2-gate.mjs",
+          "line": 6
+        },
+        {
+          "file": "scripts/rag-stage2-ui.mjs",
+          "line": 3
+        },
+        {
+          "file": "scripts/rag-stage3-check.mjs",
+          "line": 16
+        },
+        {
+          "file": "scripts/rag-synth.mjs",
+          "line": 2
+        },
+        {
+          "file": "scripts/rag-v2-test.mjs",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "api": "node:crypto",
+      "category": "node",
+      "tauriTarget": "Web Crypto API / Rust sha2 & rand crates",
+      "tauriPlugin": null,
+      "capabilities": [],
+      "difficulty": "easy",
+      "note": "Use browser Web Crypto API in frontend or Rust crypto crates in backend.",
+      "locations": [
+        {
+          "file": "electron/rag/agentFlow.cjs",
+          "line": 13
+        },
+        {
+          "file": "electron/rag/embedder.cjs",
+          "line": 1
+        },
+        {
+          "file": "electron/rag/index.cjs",
+          "line": 3
+        },
+        {
+          "file": "electron/rag/pipeline.cjs",
+          "line": 1
+        },
+        {
+          "file": "scripts/audit-runner.cjs",
+          "line": 4
+        }
+      ]
+    }
+  ],
+  "customSchemes": [],
+  "recommendedPlugins": [
+    "tauri-plugin-clipboard-manager",
+    "tauri-plugin-dialog",
+    "tauri-plugin-fs",
+    "tauri-plugin-opener",
+    "tauri-plugin-os",
+    "tauri-plugin-shell"
+  ],
+  "recommendedCapabilities": [
+    "clipboard-manager:allow-read-text",
+    "clipboard-manager:allow-write-text",
+    "core:default",
+    "core:path:default",
+    "dialog:default",
+    "fs:default",
+    "opener:default",
+    "os:default",
+    "shell:allow-execute"
+  ],
+  "risks": [],
+  "steps": [
+    {
+      "order": 1,
+      "phase": "scaffold",
+      "title": "Generate Tauri v2 scaffold and capabilities",
+      "detail": "Create src-tauri/ with capabilities: clipboard-manager:allow-read-text, clipboard-manager:allow-write-text, core:default, core:path:default, dialog:default, fs:default, opener:default, os:default, shell:allow-execute",
+      "target": "src-tauri/",
+      "difficulty": "easy"
+    },
+    {
+      "order": 2,
+      "phase": "plugins",
+      "title": "Install 6 official Tauri v2 plugin(s)",
+      "detail": "tauri-plugin-clipboard-manager, tauri-plugin-dialog, tauri-plugin-fs, tauri-plugin-opener, tauri-plugin-os, tauri-plugin-shell",
+      "target": "src-tauri/Cargo.toml",
+      "difficulty": "easy"
+    },
+    {
+      "order": 3,
+      "phase": "bridge",
+      "title": "Generate frontend shim for window.expozi",
+      "detail": "Map 6 preload bridge method(s) to Tauri invoke() so existing UI boots untouched.",
+      "target": "src/bye-electron-shim.ts",
+      "difficulty": "easy"
+    },
+    {
+      "order": 4,
+      "phase": "ipc",
+      "title": "Port IPC \"expozi:export-report\" -> #[tauri::command] expozi_export_report",
+      "detail": "Handler: electron/main.cjs:49 (expozi.exportReport)",
+      "target": "expozi_export_report",
+      "difficulty": "easy"
+    },
+    {
+      "order": 5,
+      "phase": "ipc",
+      "title": "Port IPC \"expozi:open-devtools\" -> #[tauri::command] expozi_open_devtools",
+      "detail": "Handler: electron/main.cjs:44 (expozi.openDevTools)",
+      "target": "expozi_open_devtools",
+      "difficulty": "easy"
+    },
+    {
+      "order": 6,
+      "phase": "ipc",
+      "title": "Port IPC \"expozi:reader-status\" -> #[tauri::command] expozi_reader_status",
+      "detail": "Handler: electron/main.cjs:62 (expozi.readerStatus)",
+      "target": "expozi_reader_status",
+      "difficulty": "easy"
+    },
+    {
+      "order": 7,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:cancel-download\" -> #[tauri::command] rag_cancel_download",
+      "detail": "Handler: electron/main.cjs:86",
+      "target": "rag_cancel_download",
+      "difficulty": "easy"
+    },
+    {
+      "order": 8,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:delete-key\" -> #[tauri::command] rag_delete_key",
+      "detail": "Handler: electron/main.cjs:314",
+      "target": "rag_delete_key",
+      "difficulty": "easy"
+    },
+    {
+      "order": 9,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:done\" -> #[tauri::command] rag_done",
+      "detail": "Handler: renderer-only",
+      "target": "rag_done",
+      "difficulty": "easy"
+    },
+    {
+      "order": 10,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:download-model\" -> #[tauri::command] rag_download_model",
+      "detail": "Handler: electron/main.cjs:74",
+      "target": "rag_download_model",
+      "difficulty": "easy"
+    },
+    {
+      "order": 11,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:download-progress\" -> #[tauri::command] rag_download_progress",
+      "detail": "Handler: renderer-only",
+      "target": "rag_download_progress",
+      "difficulty": "easy"
+    },
+    {
+      "order": 12,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:follow-up\" -> #[tauri::command] rag_follow_up",
+      "detail": "Handler: electron/main.cjs:237",
+      "target": "rag_follow_up",
+      "difficulty": "easy"
+    },
+    {
+      "order": 13,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:get-backend\" -> #[tauri::command] rag_get_backend",
+      "detail": "Handler: electron/main.cjs:320",
+      "target": "rag_get_backend",
+      "difficulty": "easy"
+    },
+    {
+      "order": 14,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:get-keys\" -> #[tauri::command] rag_get_keys",
+      "detail": "Handler: electron/main.cjs:313",
+      "target": "rag_get_keys",
+      "difficulty": "easy"
+    },
+    {
+      "order": 15,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:get-status\" -> #[tauri::command] rag_get_status",
+      "detail": "Handler: electron/main.cjs:73 (expozi.rag)",
+      "target": "rag_get_status",
+      "difficulty": "easy"
+    },
+    {
+      "order": 16,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:import-model\" -> #[tauri::command] rag_import_model",
+      "detail": "Handler: electron/main.cjs:94",
+      "target": "rag_import_model",
+      "difficulty": "easy"
+    },
+    {
+      "order": 17,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:library-add\" -> #[tauri::command] rag_library_add",
+      "detail": "Handler: electron/main.cjs:306",
+      "target": "rag_library_add",
+      "difficulty": "easy"
+    },
+    {
+      "order": 18,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:library-list\" -> #[tauri::command] rag_library_list",
+      "detail": "Handler: electron/main.cjs:305",
+      "target": "rag_library_list",
+      "difficulty": "easy"
+    },
+    {
+      "order": 19,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:library-remove\" -> #[tauri::command] rag_library_remove",
+      "detail": "Handler: electron/main.cjs:307",
+      "target": "rag_library_remove",
+      "difficulty": "easy"
+    },
+    {
+      "order": 20,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:load-model\" -> #[tauri::command] rag_load_model",
+      "detail": "Handler: electron/main.cjs:105",
+      "target": "rag_load_model",
+      "difficulty": "easy"
+    },
+    {
+      "order": 21,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:open-models-folder\" -> #[tauri::command] rag_open_models_folder",
+      "detail": "Handler: electron/main.cjs:90",
+      "target": "rag_open_models_folder",
+      "difficulty": "easy"
+    },
+    {
+      "order": 22,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:progress\" -> #[tauri::command] rag_progress",
+      "detail": "Handler: renderer-only",
+      "target": "rag_progress",
+      "difficulty": "easy"
+    },
+    {
+      "order": 23,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:prompt\" -> #[tauri::command] rag_prompt",
+      "detail": "Handler: electron/main.cjs:116",
+      "target": "rag_prompt",
+      "difficulty": "easy"
+    },
+    {
+      "order": 24,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:report-extractions\" -> #[tauri::command] rag_report_extractions",
+      "detail": "Handler: electron/main.cjs:296",
+      "target": "rag_report_extractions",
+      "difficulty": "easy"
+    },
+    {
+      "order": 25,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:report-qa\" -> #[tauri::command] rag_report_qa",
+      "detail": "Handler: electron/main.cjs:273",
+      "target": "rag_report_qa",
+      "difficulty": "easy"
+    },
+    {
+      "order": 26,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:report-step-data\" -> #[tauri::command] rag_report_step_data",
+      "detail": "Handler: renderer-only",
+      "target": "rag_report_step_data",
+      "difficulty": "easy"
+    },
+    {
+      "order": 27,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:report-versions\" -> #[tauri::command] rag_report_versions",
+      "detail": "Handler: electron/main.cjs:295",
+      "target": "rag_report_versions",
+      "difficulty": "easy"
+    },
+    {
+      "order": 28,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:research\" -> #[tauri::command] rag_research",
+      "detail": "Handler: electron/main.cjs:158",
+      "target": "rag_research",
+      "difficulty": "easy"
+    },
+    {
+      "order": 29,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:screening-list\" -> #[tauri::command] rag_screening_list",
+      "detail": "Handler: electron/main.cjs:300",
+      "target": "rag_screening_list",
+      "difficulty": "easy"
+    },
+    {
+      "order": 30,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:screening-set\" -> #[tauri::command] rag_screening_set",
+      "detail": "Handler: electron/main.cjs:299",
+      "target": "rag_screening_set",
+      "difficulty": "easy"
+    },
+    {
+      "order": 31,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:session-load\" -> #[tauri::command] rag_session_load",
+      "detail": "Handler: electron/main.cjs:301",
+      "target": "rag_session_load",
+      "difficulty": "easy"
+    },
+    {
+      "order": 32,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:session-memory-check\" -> #[tauri::command] rag_session_memory_check",
+      "detail": "Handler: electron/main.cjs:236",
+      "target": "rag_session_memory_check",
+      "difficulty": "easy"
+    },
+    {
+      "order": 33,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:sessions-list\" -> #[tauri::command] rag_sessions_list",
+      "detail": "Handler: electron/main.cjs:304",
+      "target": "rag_sessions_list",
+      "difficulty": "easy"
+    },
+    {
+      "order": 34,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:set-backend\" -> #[tauri::command] rag_set_backend",
+      "detail": "Handler: electron/main.cjs:321",
+      "target": "rag_set_backend",
+      "difficulty": "easy"
+    },
+    {
+      "order": 35,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:set-key\" -> #[tauri::command] rag_set_key",
+      "detail": "Handler: electron/main.cjs:308",
+      "target": "rag_set_key",
+      "difficulty": "easy"
+    },
+    {
+      "order": 36,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:status\" -> #[tauri::command] rag_status",
+      "detail": "Handler: renderer-only",
+      "target": "rag_status",
+      "difficulty": "easy"
+    },
+    {
+      "order": 37,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:stop-prompt\" -> #[tauri::command] rag_stop_prompt",
+      "detail": "Handler: electron/main.cjs:154",
+      "target": "rag_stop_prompt",
+      "difficulty": "easy"
+    },
+    {
+      "order": 38,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:stop-research\" -> #[tauri::command] rag_stop_research",
+      "detail": "Handler: electron/main.cjs:232",
+      "target": "rag_stop_research",
+      "difficulty": "easy"
+    },
+    {
+      "order": 39,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:test-key\" -> #[tauri::command] rag_test_key",
+      "detail": "Handler: electron/main.cjs:319",
+      "target": "rag_test_key",
+      "difficulty": "easy"
+    },
+    {
+      "order": 40,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:token\" -> #[tauri::command] rag_token",
+      "detail": "Handler: renderer-only",
+      "target": "rag_token",
+      "difficulty": "easy"
+    },
+    {
+      "order": 41,
+      "phase": "ipc",
+      "title": "Port IPC \"rag:tool\" -> #[tauri::command] rag_tool",
+      "detail": "Handler: renderer-only",
+      "target": "rag_tool",
+      "difficulty": "easy"
+    },
+    {
+      "order": 42,
+      "phase": "verify",
+      "title": "Replay recorded IPC calls and benchmark Electron vs Tauri",
+      "detail": "Verify 100% IPC parity, visual diff, idle RAM, bundle size, and cold launch speed.",
+      "target": ".bye-electron/recordings.json",
+      "difficulty": "easy"
+    }
+  ]
+}

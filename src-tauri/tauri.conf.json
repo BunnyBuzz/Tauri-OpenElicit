@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Expozi",
+  "version": "0.1.0",
+  "identifier": "com.expozi.desktop",
+  "build": {
+    "beforeDevCommand": "node scripts/prepare-tauri.mjs --dev && npm run dev",
+    "beforeBuildCommand": "node scripts/prepare-tauri.mjs && npm run build",
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Expozi",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 960,
+        "minHeight": 600,
+        "resizable": true,
+        "backgroundColor": "#f1f5f9"
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/icon.png",
+      "icons/icon.ico"
+    ],
+    "externalBin": [
+      "binaries/node"
+    ],
+    "resources": {
+      "../.tauri-runtime/backend/": "backend",
+      "../.tauri-runtime/node_modules/": "node_modules"
+    }
+  }
+}
