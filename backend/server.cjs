@@ -3,7 +3,7 @@
 
 // Tauri sidecar entry point.
 //
-// The Electron main process used to own these IPC handlers. Tauri owns the
+// The original Electron main process used to own these IPC handlers. Tauri owns the
 // window + native dialogs now, and this process keeps the existing RAG engine
 // (llama.cpp, ONNX embeddings, sql.js, scrapers) as a normal Node child.
 //

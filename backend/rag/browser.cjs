@@ -1,7 +1,9 @@
-// Built-in browser tier: renders pages in a hidden Electron window — the
-// app's own Chromium, i.e. a real browser fingerprint with zero downloads.
-// This is what passes bot walls (DuckDuckGo's "anomaly" page, SearXNG 429s)
-// that raw HTTP scrapers cannot.
+// Built-in browser tier: in the original Electron app it rendered pages in a
+// hidden Electron window. In the Tauri Node sidecar no Electron BrowserWindow
+// exists, so `available()` is false and callers must use the raw HTTP/Playwright
+// fallbacks instead.
+// In Electron this passed bot walls that raw HTTP scrapers could not; in
+// Tauri this tier is unavailable unless a future adapter provides a webview.
 //
 // Pages are serialized through one hidden window, which is destroyed after
 // 90s of inactivity so idle runs cost no memory. `render()` resolves with
@@ -66,7 +68,7 @@ function destroy() {
 // keeps moving.
 function render(url, extractor, { settle = 1200, timeout = 45_000 } = {}) {
   if (!available()) {
-    return Promise.reject(new Error("built-in browser unavailable (not running in Electron)"));
+    return Promise.reject(new Error("built-in browser unavailable (no hidden webview in Tauri sidecar)"));
   }
   const run = async () => {
     const w = ensureWindow();

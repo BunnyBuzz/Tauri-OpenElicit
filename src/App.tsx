@@ -677,8 +677,8 @@ export default function App() {
     }
   };
 
-  // Report export: main process shows the native save dialog and writes the
-  // file (.md directly, .pdf via printToPDF). Status is reported inline.
+  // Report export: Rust shows the native save dialog; Node writes the file
+  // (.md directly; .pdf via headless Chromium or PDFKit fallback). Status inline.
   const exportAnswer = async (format: "md" | "pdf") => {
     if (streaming || !answer || !answer.trim() || exporting) return;
     const title = reportTitle(answer, query ?? "");

@@ -23,7 +23,7 @@
     "duck-duck-scrape": "^2.2.7",
     "got-scraping": "^4.2.2",
     "lucide-react": "^0.469.0",
-    "node-llama-cpp": "^3.22.1",
+    "node-llama-cpp": "3.22.4",
     "pdfkit": "0.21.0",
     "playwright-core": "^1.64.1",
     "react": "^19.0.0",
@@ -44,7 +44,7 @@
     "vite": "^6.0.3"
   },
   "allowScripts": {
-    "node-llama-cpp@3.22.1": true,
+    "node-llama-cpp@3.22.4": true,
     "onnxruntime-node@1.30.0": true,
     "esbuild@0.25.12": true,
     "protobufjs@7.6.6": true
